@@ -1,0 +1,20 @@
+{
+  "name": "Çekirdek",
+  "short_name": "Çekirdek",
+  "description": "Alışkanlık tasarımı + Kalibrasyon — bilim tabanlı habit tracker ve aylık planlama",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0908",
+  "theme_color": "#0a0908",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
